@@ -1,0 +1,61 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f9;
+    padding: 10px;
+}
+header {
+    background-color: #dd0f0f; /* warna background */
+    color: white; /* warna tulisan */
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+
+h1 {
+    font-size: 1.8em;
+    color: #333;
+}
+
+.form-container {
+    background: #fff;
+    padding: 15px;
+    margin: 10px auto;
+    border-radius: 10px;
+    max-width: 500px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+input, select, textarea, button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+#map {
+    height: 400px;
+    width: 100%;
+    margin-top: 15px;
+    border-radius: 10px;
+}

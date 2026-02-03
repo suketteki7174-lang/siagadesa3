@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keamanan Desa Badean</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+</head>
+<body>
+
+<header>
+    <h1>SIAGA DESA</h1>
+</header>
+
+<div class="form-container">
+    <h2>LAPOR KONDISI DARURAT</h2>
+
+    <form id="laporForm">
+        <input type="text" id="nama" placeholder="Nama" required>
+        <input type="number" id="rt" placeholder="RT" required>
+        <input type="number" id="rw" placeholder="RW" required>
+        <input type="text" id="dusun" placeholder="Dusun" required>
+        <input type="text" id="desa" placeholder="Desa" required>
+
+        <select id="kondisi" required>
+            <option value="">--Pilih Kondisi--</option>
+            <option value="Pencurian">Pencurian</option>
+            <option value="Banjir">Banjir</option>
+            <option value="Longsor">Longsor</option>
+            <option value="Kebakaran">Kebakaran</option>
+            <option value="Kecelakaan">Kecelakaan</option>
+            <option value="Lainnya">Lainnya</option>
+        </select>
+
+        <textarea id="keterangan" placeholder="Keterangan"></textarea>
+
+        <button type="submit">Kirim Laporan</button>
+    </form>
+</div>
+
+<div id="map"></div>
+
+<audio id="alarmAudio"></audio>
+
+<!-- Leaflet -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<!-- APP.JS HARUS MODULE -->
+<script type="module" src="app.js"></script>
+
+<!-- Service Worker -->
+<script>
+if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function() {
+        navigator.serviceWorker.register('service-worker.js');
+    });
+}
+</script>
+
+</body>
+</html>
